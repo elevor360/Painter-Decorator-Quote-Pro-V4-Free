@@ -1,0 +1,6 @@
+{
+  "feedUrl": "advertising/adverts.json",
+  "appId": "painter-decorator-quote-pro",
+  "group": "business",
+  "refreshMinutes": 30
+}
